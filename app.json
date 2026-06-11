@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Quizzler",
+    "slug": "quizzler",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "quizzler",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/images/mascot_happy.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.harjas.quizzler"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.harjas.quizzler"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": ["expo-router", "expo-font"]
+  }
+}
