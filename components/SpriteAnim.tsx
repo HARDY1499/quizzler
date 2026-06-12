@@ -17,7 +17,6 @@ const ANIMS = {
       require('../assets/images/anim_run_0.png'),
       require('../assets/images/anim_run_1.png'),
       require('../assets/images/anim_run_2.png'),
-      require('../assets/images/anim_run_1.png'),
     ],
     aspect: 101 / 40,
   },
@@ -26,7 +25,7 @@ const ANIMS = {
     aspect: 101 / 40,
   },
   twirl: {
-    frames: [require('../assets/images/anim_twirl_0.png'), require('../assets/images/anim_twirl_1.png')],
+    frames: [require('../assets/images/anim_twirl_0.png'), require('../assets/images/anim_twirl_1.png'), require('../assets/images/anim_twirl_2.png')],
     aspect: 101 / 40,
   },
   bhangra: {
@@ -38,7 +37,7 @@ const ANIMS = {
     aspect: 101 / 40,
   },
   yogi: {
-    frames: [require('../assets/images/yogi_0.png'), require('../assets/images/yogi_1.png')],
+    frames: [require('../assets/images/yogi_0.png'), require('../assets/images/yogi_1.png'), require('../assets/images/yogi_2.png')],
     aspect: 61 / 52,
   },
 } as const;

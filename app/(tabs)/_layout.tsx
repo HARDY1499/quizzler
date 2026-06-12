@@ -21,7 +21,7 @@ export default function TabsLayout() {
       <Tabs.Screen name="index" options={{ title: 'PLAY', tabBarIcon: (p) => <TabIcon emoji="⚔️" focused={p.focused} /> }} />
       <Tabs.Screen name="ranks" options={{ title: 'RANKS', tabBarIcon: (p) => <TabIcon emoji="🏆" focused={p.focused} /> }} />
       <Tabs.Screen name="create" options={{ title: 'CREATE', tabBarIcon: (p) => <TabIcon emoji="✏️" focused={p.focused} /> }} />
-      <Tabs.Screen name="profile" options={{ title: 'ME', tabBarIcon: (p) => <TabIcon emoji="👳" focused={p.focused} /> }} />
+      <Tabs.Screen name="profile" options={{ title: 'ME', tabBarIcon: (p) => <TabIcon emoji="👤" focused={p.focused} /> }} />
     </Tabs>
   );
 }
