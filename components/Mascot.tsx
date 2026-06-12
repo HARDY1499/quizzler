@@ -37,8 +37,9 @@ export default function Mascot({ expression = 'neutral', size = 120, bounce = tr
     <Animated.View style={{ transform: [{ translateY: y }] }}>
       <Image
         source={SPRITES[expression]}
-        style={{ width: size, height: size * (30 / 28) }}
+        style={{ width: size, height: size * (45 / 40) }}
         resizeMode="contain"
+        fadeDuration={0}
       />
     </Animated.View>
   );

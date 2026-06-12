@@ -256,7 +256,7 @@ export default function MatchScreen() {
     return (
       <View style={styles.center}>
         <Text style={styles.vs}>YOU  VS  {oppName}</Text>
-        <SpriteAnim name="bhangra" size={130} />
+        <SpriteAnim name="bhangra" size={88} />
         <Text style={styles.countdown}>{countdown > 0 ? countdown : 'GO!'}</Text>
         <Scanlines />
       </View>
@@ -284,7 +284,7 @@ export default function MatchScreen() {
         <Text style={[styles.resultTitle, { color: won ? COLORS.correct : draw ? COLORS.gold : COLORS.wrong }]}>
           {won ? 'VICTORY!' : draw ? 'DRAW!' : 'DEFEAT!'}
         </Text>
-        {won ? <SpriteAnim name={waitAnim === 'idle' ? 'flex' : waitAnim} size={130} /> : <Mascot expression={draw ? 'neutral' : 'sad'} size={140} />}
+        {won ? <SpriteAnim name={waitAnim === 'idle' ? 'flex' : waitAnim} size={88} /> : <Mascot expression={draw ? 'neutral' : 'sad'} size={120} />}
         <View style={styles.scoreRow}>
           <View style={styles.scoreBox}>
             <Text style={styles.scoreLabel}>YOU</Text>
@@ -334,7 +334,7 @@ export default function MatchScreen() {
 
       {phase === 'question' && !showOptions ? (
         <View style={styles.waitWrap}>
-          <SpriteAnim name={waitAnim} size={140} />
+          <SpriteAnim name={waitAnim} size={92} />
           <Text style={styles.getReady}>GET READY...</Text>
         </View>
       ) : (

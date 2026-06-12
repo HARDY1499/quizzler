@@ -108,7 +108,7 @@ export default function SearchingScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.topic}>{topicName?.toUpperCase()}</Text>
-      <SpriteAnim name={anim} size={140} />
+      <SpriteAnim name={anim} size={100} />
       {error ? (
         <>
           <Text style={styles.error}>{error}</Text>
